@@ -132,3 +132,18 @@ deliberately NOT used as a matching key since duplicate names (e.g. multiple
 vs "Rohit Verma") could cause false splits.
 
 ## Stuck Log
+
+### 1. Git merge conflict during push
+**Problem:** While pushing Task 4 changes, got a "rejected - fetch first" 
+error, then a merge conflict in merge.py and normalize.py after pulling.
+
+**What I searched:** Looked up the exact git error messages 
+("failed to push some refs", "non-fast-forward").
+
+**What I did:** Ran `git pull origin main --allow-unrelated-histories`, then 
+resolved conflicts in VS Code by choosing "Accept Current Change" since my 
+local versions were the tested, working versions. Committed the merge and 
+pushed again.
+
+**What I'd do differently:** Always `git pull` before starting new work in a 
+session, to avoid diverging from remote in the first place.

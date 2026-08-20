@@ -1,8 +1,15 @@
 import streamlit as st
 import re
 import io
+import sqlite3
+import os
+from datetime import datetime
 from streamlit_mic_recorder import mic_recorder
 from pydub import AudioSegment
+
+
+DB_PATH = os.path.join("..", "task1_merge", "consultbae.db")
+AUDIO_FOLDER = "audio_files"
 
 
 def extract_audio_properties(audio_bytes):
@@ -22,6 +29,60 @@ def extract_audio_properties(audio_bytes):
         "bitrate_kbps": round(bitrate_kbps, 2),
         "loudness_db": round(loudness_db, 2) if loudness_db != float('-inf') else None
     }
+
+
+def save_submission(name, phone, audio_bytes, props):
+    os.makedirs(AUDIO_FOLDER, exist_ok=True)
+
+    conn = sqlite3.connect(DB_PATH)
+    cur = conn.cursor()
+
+    cur.execute("""
+        CREATE TABLE IF NOT EXISTS audio_submissions (
+            submission_id INTEGER PRIMARY KEY AUTOINCREMENT,
+            person_id INTEGER,
+            name TEXT,
+            phone TEXT,
+            audio_path TEXT,
+            duration_sec REAL,
+            sample_rate_khz REAL,
+            bitrate_kbps REAL,
+            loudness_db REAL,
+            submitted_at TEXT,
+            FOREIGN KEY (person_id) REFERENCES people(person_id)
+        )
+    """)
+
+    cur.execute("SELECT person_id FROM people WHERE phone = ?", (phone,))
+    result = cur.fetchone()
+
+    if result:
+        person_id = result[0]
+    else:
+        cur.execute("""
+            INSERT INTO people (name, phone, source1_match, source2_match, source3_match)
+            VALUES (?, ?, 0, 0, 0)
+        """, (name, phone))
+        person_id = cur.lastrowid
+
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    filename = f"{phone}_{timestamp}.wav"
+    filepath = os.path.join(AUDIO_FOLDER, filename)
+    with open(filepath, "wb") as f:
+        f.write(audio_bytes)
+
+    cur.execute("""
+        INSERT INTO audio_submissions
+        (person_id, name, phone, audio_path, duration_sec, sample_rate_khz, bitrate_kbps, loudness_db, submitted_at)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+    """, (
+        person_id, name, phone, filepath,
+        props["duration_sec"], props["sample_rate_khz"], props["bitrate_kbps"], props["loudness_db"],
+        datetime.now().isoformat()
+    ))
+
+    conn.commit()
+    conn.close()
 
 
 st.title("ConsultBae — Audio Submission")
@@ -71,6 +132,7 @@ if submitted:
             st.error(e)
     else:
         props = extract_audio_properties(audio_bytes)
-        st.success(f"Thanks {name}, your submission was received!")
+        save_submission(name.strip(), phone.strip(), audio_bytes, props)
+        st.success(f"Thanks {name}, your submission was received and saved!")
         st.write("**Extracted Audio Properties:**")
         st.json(props)

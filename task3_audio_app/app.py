@@ -11,6 +11,43 @@ from pydub import AudioSegment
 DB_PATH = os.path.join("..", "task1_merge", "consultbae.db")
 AUDIO_FOLDER = "audio_files"
 
+st.set_page_config(page_title="ConsultBae Audio Submission", page_icon="🎙️", layout="centered")
+
+st.markdown("""
+    <style>
+    .main-header {
+        font-size: 34px;
+        font-weight: 800;
+        color: #1a1a2e;
+        margin-bottom: 0px;
+    }
+    .sub-header {
+        color: #6b7280;
+        font-size: 16px;
+        margin-bottom: 28px;
+    }
+    .section-label {
+        font-size: 15px;
+        font-weight: 700;
+        color: #1a1a2e;
+        margin-top: 18px;
+        margin-bottom: 8px;
+    }
+    div.stButton > button {
+        background-color: #4f46e5;
+        color: white;
+        border-radius: 8px;
+        padding: 8px 24px;
+        font-weight: 600;
+        border: none;
+    }
+    div.stButton > button:hover {
+        background-color: #4338ca;
+        color: white;
+    }
+    </style>
+""", unsafe_allow_html=True)
+
 
 def extract_audio_properties(audio_bytes):
     audio = AudioSegment.from_file(io.BytesIO(audio_bytes))
@@ -85,21 +122,24 @@ def save_submission(name, phone, audio_bytes, props):
     conn.close()
 
 
-st.title("ConsultBae — Audio Submission")
-st.subheader("Submit your details and audio")
+st.markdown('<div class="main-header">🎙️ ConsultBae Audio Submission</div>', unsafe_allow_html=True)
+st.markdown('<div class="sub-header">Enter your details and record or upload your audio clip</div>', unsafe_allow_html=True)
 
-name = st.text_input("Full Name")
-phone = st.text_input("Phone Number")
+col1, col2 = st.columns(2)
+with col1:
+    name = st.text_input("Full Name", placeholder="e.g. Naina Sharma")
+with col2:
+    phone = st.text_input("Phone Number", placeholder="10-digit number")
 
-st.write("**Option 1: Record audio directly**")
+st.markdown('<div class="section-label">🎤 Option 1: Record audio directly</div>', unsafe_allow_html=True)
 recorded_audio = mic_recorder(
-    start_prompt="Start Recording",
-    stop_prompt="Stop Recording",
+    start_prompt="⏺️ Start Recording",
+    stop_prompt="⏹️ Stop Recording",
     key="recorder"
 )
 
-st.write("**Option 2: Or upload an audio file**")
-uploaded_file = st.file_uploader("Upload an audio file", type=["wav", "mp3", "m4a", "ogg"])
+st.markdown('<div class="section-label">📁 Option 2: Or upload an audio file</div>', unsafe_allow_html=True)
+uploaded_file = st.file_uploader("Upload an audio file", type=["wav", "mp3", "m4a", "ogg"], label_visibility="collapsed")
 
 audio_bytes = None
 if recorded_audio is not None:
@@ -109,6 +149,7 @@ elif uploaded_file is not None:
     audio_bytes = uploaded_file.read()
     st.audio(audio_bytes)
 
+st.write("")
 submitted = st.button("Submit")
 
 if submitted:
@@ -133,6 +174,11 @@ if submitted:
     else:
         props = extract_audio_properties(audio_bytes)
         save_submission(name.strip(), phone.strip(), audio_bytes, props)
-        st.success(f"Thanks {name}, your submission was received and saved!")
-        st.write("**Extracted Audio Properties:**")
-        st.json(props)
+        st.success(f"✅ Thanks {name}, your submission was received and saved!")
+
+        st.markdown('<div class="section-label">📊 Extracted Audio Properties</div>', unsafe_allow_html=True)
+        m1, m2, m3, m4 = st.columns(4)
+        m1.metric("Duration", f"{props['duration_sec']}s")
+        m2.metric("Sample Rate", f"{props['sample_rate_khz']} kHz")
+        m3.metric("Bitrate", f"{props['bitrate_kbps']} kbps")
+        m4.metric("Loudness", f"{props['loudness_db']} dB" if props['loudness_db'] is not None else "N/A")

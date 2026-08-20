@@ -1,0 +1,204 @@
+{
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "8d6f97ad-87cf-4e49-ae81-230feb8346cc",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"people\": [\n    {\"id\": 1, \"name\": \"Tanvi Gupta\", \"skills\": \"n8n, LangChain, REST APIs, MongoDB, SQL\"},\n    {\"id\": 2, \"name\": \"Manish Reddy\", \"skills\": \"Docker, Zapier, JavaScript\"},\n    {\"id\": 3, \"name\": \"Priya Singh\", \"skills\": \"React, Zapier, n8n, MySQL, Python, SQL\"},\n    {\"id\": 4, \"name\": \"Vikram Saxena\", \"skills\": \"Selenium, Web Scraping, React, Docker, SQL, FastAPI\"},\n    {\"id\": 5, \"name\": \"Amit Agarwal\", \"skills\": \"SQL, Python, JavaScript, Docker\"},\n    {\"id\": 6, \"name\": \"Sahil Malhotra\", \"skills\": \"FastAPI, Docker, MySQL, Zapier, Pandas, REST APIs\"},\n    {\"id\": 7, \"name\": \"Shreya Gupta\", \"skills\": \"Zapier, Web Scraping, Docker, n8n, Python\"},\n    {\"id\": 8, \"name\": \"Isha Chopra\", \"skills\": \"React, JavaScript, MySQL\"},\n    {\"id\": 9, \"name\": \"Priya Nair\", \"skills\": \"Zapier, REST APIs, React, Python, n8n, Web Scraping\"},\n    {\"id\": 10, \"name\": \"Rohit Mishra\", \"skills\": \"Docker, Pandas, FastAPI, SQL, Zapier, MySQL\"},\n    {\"id\": 11, \"name\": \"Rahul Malhotra\", \"skills\": \"MySQL, REST APIs, SQL, MongoDB, Selenium\"},\n    {\"id\": 12, \"name\": \"Rahul Jain\", \"skills\": \"Zapier, Selenium, Docker, Python\"},\n    {\"id\": 13, \"name\": \"Nikhil Malhotra\", \"skills\": \"FastAPI, JavaScript, Web Scraping, SQL, Python\"},\n    {\"id\": 14, \"name\": \"Karan Bhatia\", \"skills\": \"SQL, MongoDB, Selenium, Zapier, Web Scraping, JavaScript\"},\n    {\"id\": 15, \"name\": \"Ritu Sharma\", \"skills\": \"n8n, Web Scraping, MongoDB, SQL, React\"},\n    {\"id\": 16, \"name\": \"Arjun Mishra\", \"skills\": \"React, Docker, JavaScript\"},\n    {\"id\": 17, \"name\": \"Meera Bhatia\", \"skills\": \"LangChain, Docker, MySQL, Python, SQL, React\"},\n    {\"id\": 18, \"name\": \"Varun Jain\", \"skills\": \"n8n, Web Scraping, FastAPI, MySQL, Pandas, MongoDB\"},\n    {\"id\": 19, \"name\": \"Arjun Mehta\", \"skills\": \"SQL, Selenium, n8n\"},\n    {\"id\": 20, \"name\": \"Kavya Mehta\", \"skills\": \"n8n, MongoDB, FastAPI, Pandas, React\"},\n    {\"id\": 21, \"name\": \"Sneha Chopra\", \"skills\": \"Pandas, React, MySQL, JavaScript, SQL\"},\n    {\"id\": 22, \"name\": \"Deepak Mehta\", \"skills\": \"MySQL, MongoDB, n8n, LangChain, REST APIs, Selenium\"},\n    {\"id\": 23, \"name\": \"Pooja Gupta\", \"skills\": \"Docker, MySQL, SQL, n8n, Selenium\"},\n    {\"id\": 24, \"name\": \"R. Verma\", \"skills\": \"Python, React, MongoDB\"},\n    {\"id\": 25, \"name\": \"Sneha Mishra\", \"skills\": \"MySQL, Docker, Selenium, Pandas\"},\n    {\"id\": 26, \"name\": \"Nikhil Chopra\", \"skills\": \"Pandas, SQL, n8n\"},\n    {\"id\": 27, \"name\": \"Priya Saxena\", \"skills\": \"Python, MySQL, Zapier, React\"},\n    {\"id\": 28, \"name\": \"Varun Saxena\", \"skills\": \"MongoDB, Zapier, SQL, LangChain, MySQL, REST APIs\"},\n    {\"id\": 29, \"name\": \"Gaurav Mehta\", \"skills\": \"REST APIs, SQL, Selenium, FastAPI\"},\n    {\"id\": 30, \"name\": \"Rohit Nair\", \"skills\": \"REST APIs, n8n, Web Scraping, Docker\"},\n    {\"id\": 31, \"name\": \"Deepak Nair\", \"skills\": \"React, n8n, MongoDB, Pandas\"},\n    {\"id\": 32, \"name\": \"Rahul Chopra\", \"skills\": \"Zapier, Docker, Python\"},\n    {\"id\": 33, \"name\": \"Deepak Singh\", \"skills\": \"Web Scraping, FastAPI, Docker, React\"},\n    {\"id\": 34, \"name\": \"Amit Reddy\", \"skills\": \"React, MySQL, LangChain\"},\n    {\"id\": 35, \"name\": \"Tanvi Agarwal\", \"skills\": \"MongoDB, REST APIs, FastAPI, Web Scraping\"},\n    {\"id\": 36, \"name\": \"Nikhil Mehta\", \"skills\": \"Docker, LangChain, Zapier, Selenium, Python, React\"},\n    {\"id\": 37, \"name\": \"Isha Kapoor\", \"skills\": \"FastAPI, Python, JavaScript, Selenium, React, MySQL\"},\n    {\"id\": 38, \"name\": \"Arjun Bhatia\", \"skills\": \"Zapier, REST APIs, SQL, FastAPI, Pandas, Web Scraping\"},\n    {\"id\": 39, \"name\": \"Isha Sharma\", \"skills\": \"n8n, Python, Selenium, JavaScript, REST APIs, MongoDB\"},\n    {\"id\": 40, \"name\": \"Neha Bhatia\", \"skills\": \"FastAPI, Zapier, JavaScript, Selenium\"},\n    {\"id\": 41, \"name\": \"Arjun Mehta\", \"skills\": \"fastapi, pandas, web scraping, zapier, docker, mysql\"},\n    {\"id\": 42, \"name\": \"Manish Bhatia\", \"skills\": \"pandas, docker, javascript, react, rest apis, web scraping\"},\n    {\"id\": 43, \"name\": \"Divya Chopra\", \"skills\": \"zapier, docker, mongodb, fastapi\"},\n    {\"id\": 44, \"name\": \"Karan Chopra\", \"skills\": \"n8n, selenium, python, mongodb, pandas\"},\n    {\"id\": 45, \"name\": \"Vikram Mehta\", \"skills\": \"rest apis, python, langchain\"},\n    {\"id\": 46, \"name\": \"Pooja Kapoor\", \"skills\": \"rest apis, sql, react\"},\n    {\"id\": 47, \"name\": \"Kavya Verma\", \"skills\": \"sql, pandas, web scraping, react\"},\n    {\"id\": 48, \"name\": \"Tanvi Reddy\", \"skills\": \"langchain, docker, python, rest apis, sql\"},\n    {\"id\": 49, \"name\": \"Varun Singh\", \"skills\": \"python, react, fastapi, mongodb\"},\n    {\"id\": 50, \"name\": \"Tanvi Kapoor\", \"skills\": \"docker, selenium, web scraping, mysql\"},\n    {\"id\": 51, \"name\": \"Nikhil Nair\", \"skills\": \"python, n8n, web scraping\"},\n    {\"id\": 52, \"name\": \"Pooja Reddy\", \"skills\": \"pandas, docker, fastapi, web scraping, sql\"},\n    {\"id\": 53, \"name\": \"Tanvi Sharma\", \"skills\": \"langchain, python, web scraping, n8n, fastapi\"},\n    {\"id\": 54, \"name\": \"Deepak Nair\", \"skills\": \"javascript, react, docker, web scraping, mysql, sql\"},\n    {\"id\": 55, \"name\": \"Anjali Agarwal\", \"skills\": \"sql, javascript, selenium, rest apis, docker, react\"}\n  ]\n}\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        224,
+        0
+      ],
+      "id": "f1a6259c-9ee8-4cd7-ba54-a9329e2eb2cc",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "people",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        448,
+        0
+      ],
+      "id": "6d94af1f-5d97-432c-90d5-3c3beb740e7b",
+      "name": "Split Out"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        672,
+        0
+      ],
+      "id": "b2e76bc7-fa9c-44be-84e0-41ee46d6f841",
+      "name": "Loop Over Items"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=You are a skill categorization assistant. Based on the following skills, assign ONE category from this list: \"automation-heavy\", \"web dev\", \"data\", \"backend\", \"testing/QA\".\n\nSkills: {{ $json.skills }}\n\nReply with ONLY the category name, nothing else.",
+        "messages": {
+          "messageValues": []
+        },
+        "batching": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.9,
+      "position": [
+        992,
+        0
+      ],
+      "id": "22c8e401-825c-433e-af5f-bee5bf712929",
+      "name": "Basic LLM Chain"
+    },
+    {
+      "parameters": {
+        "model": "openai/gpt-oss-20b",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+      "typeVersion": 1,
+      "position": [
+        1248,
+        144
+      ],
+      "id": "0260d65c-86a1-44d1-b5f2-0a600d82a53c",
+      "name": "Groq Chat Model",
+      "credentials": {
+        "groqApi": {
+          "id": "y9APKtowaPSYhMIk",
+          "name": "Groq account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "amount": 3
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1360,
+        0
+      ],
+      "id": "de7be79d-e9fc-47fa-a882-29ee7e88059e",
+      "name": "Wait",
+      "webhookId": "57c31fb5-04b1-4bd7-8eed-0a62a0a2fddd"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Split Out",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Out": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Groq Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Basic LLM Chain",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Basic LLM Chain": {
+      "main": [
+        [
+          {
+            "node": "Wait",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "26e59dad-1f76-4eaf-99ec-622559ede406",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "b88d0ef071c8d8e94f452e828785fe0965e98501294284c3be0941796c935f5c"
+  },
+  "nodeGroups": [],
+  "id": "4HIZW6nXT5rdZ2Uo",
+  "tags": []
+}

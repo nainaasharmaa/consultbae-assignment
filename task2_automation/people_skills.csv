@@ -1,0 +1,63 @@
+person_id,name,phone,email,city,experience_years,current_ctc,applied_date,skills_naukri,gig_rate,gig_status,skills_gig,verified,projects_completed,source1_match,source2_match,source3_match
+1,Tanvi Gupta,9000000254,tanvi.gupta31@example.com,bengaluru,4.2,417964,24-07-2026,"n8n, LangChain, REST APIs, MongoDB, SQL",1331/hr,paused,"n8n, langchain, rest apis, mongodb, sql",0,14,1,1,1
+2,Manish Reddy,9000000237,manish.reddy73@example.com,gurgaon,3.5,332456,2026-08-08,"Docker, Zapier, JavaScript",,,,,,1,0,0
+3,Priya Singh,9000000287,priya.singh61@mailtest.example.org,gurgaon,3.0,775670,01-08-2026,"React, Zapier, n8n, MySQL, Python, SQL",,,,1,3,1,0,1
+4,Vikram Saxena,9000000113,vikram.saxena60@example.com,gurgaon,1.9,654699,7 Jul 2026,"Selenium, Web Scraping, React, Docker, SQL, FastAPI",843/hr,Active,"selenium, web scraping, react, docker, sql, fastapi",0,15,1,1,1
+5,Amit Agarwal,9000000288,amit.agarwal3@mailtest.example.org,pune,1.8,420000,19-07-2026,"SQL, Python, JavaScript, Docker",,,,,,1,0,0
+6,Sahil Malhotra,9000000143,sahil.malhotra1@example.in,noida,1.7,806661,07/13/2026,"FastAPI, Docker, MySQL, Zapier, Pandas, REST APIs",,,,0,0,1,0,1
+7,Shreya Gupta,9000000227,shreya.gupta85@example.com,noida,3.3,830000,19 Jul 2026,"Zapier, Web Scraping, Docker, n8n, Python",,,,1,13,1,0,1
+8,Isha Chopra,9000000138,isha.chopra95@mailtest.example.org,pune,5.4,472935,2026-08-02,"React, JavaScript, MySQL",1406/hr,active,"react, javascript, mysql",0,7,1,1,1
+9,Priya Nair,9000000222,priya.nair70@example.com,gurgaon,5.6,366311,28-07-2026,"Zapier, REST APIs, React, Python, n8n, Web Scraping",,,,,,1,0,0
+10,Rohit Mishra,9000000167,rohit.mishra70@mailtest.example.org,delhi,4.4,871686,2026-07-13,"Docker, Pandas, FastAPI, SQL, Zapier, MySQL",,,,,,1,0,0
+11,Rahul Malhotra,9000000260,rahul.malhotra69@mailtest.example.org,delhi,2.5,864237,07/03/2026,"MySQL, REST APIs, SQL, MongoDB, Selenium",,,,0,4,1,0,1
+12,Rahul Jain,9000000114,rahul.jain34@example.in,noida,2.8,1195422,2026-06-24,"Zapier, Selenium, Docker, Python",,,,,,1,0,0
+13,Nikhil Malhotra,9000000145,nikhil.malhotra41@example.in,delhi,4.2,509999,21-08-2026,"FastAPI, JavaScript, Web Scraping, SQL, Python",,,,,,1,0,0
+14,Karan Bhatia,9000000211,karan.bhatia32@mailtest.example.org,noida,4.7,826748,8 Jul 2026,"SQL, MongoDB, Selenium, Zapier, Web Scraping, JavaScript",403/hr,active,"sql, mongodb, selenium, zapier, web scraping, javascript",1,2,1,1,1
+15,Ritu Sharma,9000000146,ritu.sharma23@mailtest.example.org,noida,4.8,610000,2026-08-03,"n8n, Web Scraping, MongoDB, SQL, React",,,,1,15,1,0,1
+16,Arjun Mishra,9000000106,arjun.mishra70@example.com,delhi,1.3,580000,22-08-2026,"React, Docker, JavaScript",440/hr,ACTIVE,"react, docker, javascript",0,10,1,1,1
+17,Meera Bhatia,9000000223,meera.bhatia52@mailtest.example.org,delhi,5.1,1120000,2026-07-03,"LangChain, Docker, MySQL, Python, SQL, React",330/hr,active,"langchain, docker, mysql, python, sql, react",0,4,1,1,1
+18,Varun Jain,9000000263,varun.jain29@example.com,pune,3.1,760000,08/19/2026,"n8n, Web Scraping, FastAPI, MySQL, Pandas, MongoDB",1415/hr,Active,"n8n, web scraping, fastapi, mysql, pandas, mongodb",1,14,1,1,1
+19,Arjun Mehta,9000000131,arjun.mehta9@example.in,noida,4.0,1181149,21-07-2026,"SQL, Selenium, n8n",,,,0,9,1,0,1
+20,Kavya Mehta,9000000177,kavya.mehta7@example.com,bengaluru,5.1,240000,2 Jul 2026,"n8n, MongoDB, FastAPI, Pandas, React",,,,,,1,0,0
+21,Sneha Chopra,9000000162,sneha.chopra99@example.in,pune,4.9,1000000,03-07-2026,"Pandas, React, MySQL, JavaScript, SQL",28k/month,Active,"pandas, react, mysql, javascript, sql",0,14,1,1,1
+22,Deepak Mehta,9000000116,deepak.mehta86@example.in,noida,2.7,327287,2026-07-23,"MySQL, MongoDB, n8n, LangChain, REST APIs, Selenium",,,,1,11,1,0,1
+23,Pooja Gupta,9000000271,pooja.gupta57@mailtest.example.org,noida,3.9,1190000,24-06-2026,"Docker, MySQL, SQL, n8n, Selenium",,,,,,1,0,0
+24,R. Verma,9000000294,rohit.verma13@mailtest.example.org,bengaluru,2.4,610000,08/13/2026,"Python, React, MongoDB",,,,,,1,0,0
+25,Sneha Mishra,9000000229,sneha.mishra14@mailtest.example.org,pune,1.4,410629,15-06-2026,"MySQL, Docker, Selenium, Pandas",,,,,,1,0,0
+26,Nikhil Chopra,9000000103,nikhil.chopra70@example.com,noida,0.8,780000,07/03/2026,"Pandas, SQL, n8n",,,,,,1,0,0
+27,Priya Saxena,9000000231,priya.saxena61@example.com,delhi,5.0,660000,08/16/2026,"Python, MySQL, Zapier, React",,,,0,12,1,0,1
+28,Varun Saxena,9000000170,varun.saxena21@example.in,gurgaon,3.7,775796,5 Jul 2026,"MongoDB, Zapier, SQL, LangChain, MySQL, REST APIs",917/hr,Inactive,"mongodb, zapier, sql, langchain, mysql, rest apis",1,1,1,1,1
+29,Gaurav Mehta,9000000133,gaurav.mehta79@mailtest.example.org,bengaluru,3.1,792474,19-07-2026,"REST APIs, SQL, Selenium, FastAPI",56k/month,ACTIVE,"rest apis, sql, selenium, fastapi",0,1,1,1,1
+30,Rohit Nair,9000000268,rohit.nair32@mailtest.example.org,gurgaon,2.4,760000,2026-08-19,"REST APIs, n8n, Web Scraping, Docker",,,,1,13,1,0,1
+31,Deepak Nair,9000000296,deepak.nair44@example.com,bengaluru,5.0,1160787,15 Jul 2026,"React, n8n, MongoDB, Pandas",465/hr,paused,"react, n8n, mongodb, pandas",1,2,1,1,1
+32,Rahul Chopra,9000000137,rahul.chopra70@example.com,noida,1.7,270000,27 Jul 2026,"Zapier, Docker, Python",72k/month,Inactive,"zapier, docker, python",0,10,1,1,1
+33,Deepak Singh,9000000202,deepak.singh36@mailtest.example.org,bengaluru,1.7,1135514,08/11/2026,"Web Scraping, FastAPI, Docker, React",,,,,,1,0,0
+34,Amit Reddy,9000000165,amit.reddy9@mailtest.example.org,delhi,2.7,1140000,21 Jul 2026,"React, MySQL, LangChain",,,,,,1,0,0
+35,Tanvi Agarwal,9000000148,tanvi.agarwal97@example.in,pune,5.0,626740,27 Jul 2026,"MongoDB, REST APIs, FastAPI, Web Scraping",1231/hr,Active,"mongodb, rest apis, fastapi, web scraping",0,3,1,1,1
+36,Nikhil Mehta,9000000104,nikhil.mehta5@example.com,pune,2.9,930000,2026-07-26,"Docker, LangChain, Zapier, Selenium, Python, React",,,,1,10,1,0,1
+37,Isha Kapoor,9000000295,isha.kapoor54@example.com,delhi,5.1,590000,08/21/2026,"FastAPI, Python, JavaScript, Selenium, React, MySQL",15k/month,active,"fastapi, python, javascript, selenium, react, mysql",1,6,1,1,1
+38,Arjun Bhatia,9000000212,arjun.bhatia14@example.com,delhi,1.5,621881,02-06-2026,"Zapier, REST APIs, SQL, FastAPI, Pandas, Web Scraping",,,,,,1,0,0
+39,Isha Sharma,9000000259,isha.sharma15@example.com,delhi,3.5,1030000,07/12/2026,"n8n, Python, Selenium, JavaScript, REST APIs, MongoDB",,,,,,1,0,0
+40,Neha Bhatia,9000000273,neha.bhatia60@mailtest.example.org,pune,4.2,694306,22 Jul 2026,"FastAPI, Zapier, JavaScript, Selenium",79k/month,Active,"fastapi, zapier, javascript, selenium",0,10,1,1,1
+41,Arjun Mehta,,arjun.mehta77@mailtest.example.org,noida,,,,,42k/month,Inactive,"fastapi, pandas, web scraping, zapier, docker, mysql",,,0,1,0
+42,Manish Bhatia,,manish.bhatia3@example.com,noida,,,,,73k/month,ACTIVE,"pandas, docker, javascript, react, rest apis, web scraping",,,0,1,0
+43,Divya Chopra,,divya.chopra59@example.in,noida,,,,,55k/month,Inactive,"zapier, docker, mongodb, fastapi",,,0,1,0
+44,Karan Chopra,,karan.chopra76@mailtest.example.org,pune,,,,,437/hr,ACTIVE,"n8n, selenium, python, mongodb, pandas",,,0,1,0
+45,Vikram Mehta,,vikram.mehta6@example.com,pune,,,,,22k/month,ACTIVE,"rest apis, python, langchain",,,0,1,0
+46,Pooja Kapoor,,pooja.kapoor62@example.in,noida,,,,,21k/month,Active,"rest apis, sql, react",,,0,1,0
+47,Kavya Verma,,kavya.verma74@mailtest.example.org,gurgaon,,,,,1483/hr,active,"sql, pandas, web scraping, react",,,0,1,0
+48,Tanvi Reddy,,tanvi.reddy80@example.com,pune,,,,,59k/month,paused,"langchain, docker, python, rest apis, sql",,,0,1,0
+49,Varun Singh,,varun.singh81@example.com,noida,,,,,763/hr,ACTIVE,"python, react, fastapi, mongodb",,,0,1,0
+50,Tanvi Kapoor,,tanvi.kapoor38@example.com,delhi,,,,,38k/month,ACTIVE,"docker, selenium, web scraping, mysql",,,0,1,0
+51,Nikhil Nair,,nikhil.nair26@example.in,gurgaon,,,,,1018/hr,Active,"python, n8n, web scraping",,,0,1,0
+52,Pooja Reddy,,pooja.reddy96@mailtest.example.org,noida,,,,,590/hr,Inactive,"pandas, docker, fastapi, web scraping, sql",,,0,1,0
+53,Tanvi Sharma,,tanvi.sharma56@mailtest.example.org,noida,,,,,73k/month,ACTIVE,"langchain, python, web scraping, n8n, fastapi",,,0,1,0
+54,Deepak Nair,,deepak.nair57@example.in,delhi,,,,,1462/hr,Active,"javascript, react, docker, web scraping, mysql, sql",,,0,1,0
+55,Anjali Agarwal,,anjali.agarwal53@mailtest.example.org,bengaluru,,,,,71k/month,Inactive,"sql, javascript, selenium, rest apis, docker, react",,,0,1,0
+56,Name,,,city,,,,,,,,0,Projects Completed,0,0,1
+57,Arjun Mehta,9000000272,,noida,,,,,,,,1,14,0,0,1
+58,Manish Bhatia,9000000161,,noida,,,,,,,,1,5,0,0,1
+59,Divya Chopra,9000000111,,noida,,,,,,,,0,5,0,0,1
+60,Karan Chopra,9000000245,,pune,,,,,,,,0,10,0,0,1
+61,Vikram Mehta,9000000261,,pune,,,,,,,,1,2,0,0,1
+62,audio,9866543210,,,,,,,,,,,,0,0,0

@@ -10,7 +10,7 @@ df1 = pd.read_csv("source1_naukri_applicants.csv")
 df2 = pd.read_csv("source2_gig_workers.csv")
 df3 = pd.read_csv("source3_cbnexus_contacts.csv")
 
-# ---------- Step 2: Clean source2 (empty row + corrupted shifted row) ----------
+# ---------- Step 2: Clean source2  ----------
 df2 = df2.dropna(subset=["email_id"])
 df2 = df2[df2["email_id"].str.contains("@", na=False)]
 
@@ -28,7 +28,7 @@ df3["phone_norm"] = df3["Phone Number"].apply(normalize_phone)
 df3["city_norm"] = df3["City"].apply(normalize_city)
 df3["name_norm"] = df3["Name"].apply(normalize_name)
 
-# ---------- Step 4: Remove duplicates within source1 itself ----------
+# ---------- Step 4: Remove duplicates  ----------
 df1 = df1.drop_duplicates(subset=["phone_norm", "email_norm"], keep="first")
 
 # ---------- Step 5: Matching engine ----------

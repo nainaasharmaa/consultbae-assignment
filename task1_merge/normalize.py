@@ -35,7 +35,7 @@ def normalize_ctc(ctc):
     if ctc is None:
         return None
     ctc = float(ctc)
-    if ctc < 100:          # ye lakhs mein hai (jaise 4.2 ya 8.3)
+    if ctc < 100:         
         return int(ctc * 100000)
     return int(ctc)
 
